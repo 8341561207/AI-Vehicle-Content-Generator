@@ -13,7 +13,7 @@ A GenAI-powered Streamlit application that generates personalized vehicle market
 - Python
 - Streamlit
 - Hugging Face Inference API
-- Stable Diffusion / FLUX Models
+- FLUX.1-schnell
 - Pillow
 - Requests
 
